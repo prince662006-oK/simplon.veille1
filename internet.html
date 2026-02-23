@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="ordi.css">
+    <title>Expertise - internet</title>
+</head>
+<body>
+    <style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+header {
+    display: flex;
+    height: 70px;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 { color: #5d2a2a; margin: 0; }
+
+nav {
+    background-color: #e63946;
+    padding: 15px 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav ul a.active { border-bottom: 2px solid white; }
+
+.hero-image {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+.content-container {
+    max-width: 800px; 
+    margin: -50px auto 50px auto; 
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.article-title {
+    color: #e63946;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.article-text h2 {
+    color: #5d2a2a;
+    margin-top: 30px;
+}
+
+.article-text p {
+    margin-bottom: 15px;
+    font-size: 18px;
+    text-align: justify;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+    </style>
+    <header>
+        <h1>Expertise</h1>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li> <li><a href="electricite.html" >Electricité</a></li>
+        <li><a href="ordi.html">Ordinateur</a></li>
+        <li><a href="logiciel.html">Logiciel</a></li>
+        <li><a href="internet.html" class="active">Internet</a></li>
+        <li><a href="smart.html">Smartphone</a></li>
+        <li><a href="ia.html">IA</a></li>
+        <li><a href="super.html">Super-ordinateur</a></li>
+      </ul>
+    </nav>
+
+    <main>
+        <div class="hero-image">
+            <img src="inter.jpeg" alt="Bannière ordinateur">
+        </div>
+
+        <article class="content-container">
+    <h1 class="article-title">Internet : L'Autoroute Mondiale de l'Information</h1>
+    
+    <div class="article-text">
+        <p>Internet est un réseau mondial de réseaux connectés entre eux. Ce n'est pas un nuage magique, mais une infrastructure physique immense composée de câbles sous-marins, de fibres optiques et de satellites qui relient les continents en quelques millisecondes.</p>
+        
+        <h2>Comment les données voyagent-elles ?</h2>
+        <p>Lorsque vous envoyez un message, il est découpé en petits morceaux appelés <strong>paquets</strong>. Ces paquets circulent de routeur en routeur via le protocole <strong>TCP/IP</strong> jusqu'à leur destination, où ils sont réassemblés. C'est ce qui permet à une personne à Abidjan de communiquer instantanément avec quelqu'un à Paris ou Tokyo.</p>
+
+        
+
+        <h2>Le Web vs Internet</h2>
+        <p>On confond souvent les deux, mais Internet est l'autoroute (l'infrastructure), tandis que le <strong>Web (WWW)</strong> est l'un des camions qui roulent dessus (un service). Le Web nous permet de consulter des pages HTML comme celle-ci grâce au protocole HTTP.</p>
+
+        <h2>Internet et notre projet de sécurité</h2>
+        <p>Pour notre application de prédiction d'agression, Internet est le lien vital. C'est grâce au réseau que les utilisateurs pourront envoyer des alertes en temps réel et que notre serveur pourra renvoyer instantanément les zones de risques calculées. Sans une connexion rapide et stable, la sécurité ne peut pas être réactive.</p>
+    </div>
+</article>
+    </main>
+
+    <footer>
+        <p>Copyright 2026 - Simplon Côte d'Ivoire - Toute reproduction interdite</p>
+    </footer>
+</body>
+</html>

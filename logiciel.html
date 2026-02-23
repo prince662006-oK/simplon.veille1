@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="ordi.css">
+    <title>Expertise - logiciel</title>
+</head>
+<body>
+    <style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+header {
+    display: flex;
+    height: 70px;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 { color: #5d2a2a; margin: 0; }
+
+nav {
+    background-color: #e63946;
+    padding: 15px 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav ul a.active { border-bottom: 2px solid white; }
+
+.hero-image {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+.content-container {
+    max-width: 800px; 
+    margin: -50px auto 50px auto; 
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.article-title {
+    color: #e63946;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.article-text h2 {
+    color: #5d2a2a;
+    margin-top: 30px;
+}
+
+.article-text p {
+    margin-bottom: 15px;
+    font-size: 18px;
+    text-align: justify;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+    </style>
+    <header>
+        <h1>Expertise</h1>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li> <li><a href="electricite.html" >Electricité</a></li>
+        <li><a href="ordi.html">Ordinateur</a></li>
+        <li><a href="logiciel.html" class="active">Logiciel</a></li>
+        <li><a href="internet.html">Internet</a></li>
+        <li><a href="smart.html">Smartphone</a></li>
+        <li><a href="ia.html">IA</a></li>
+        <li><a href="super.html">Super-ordinateur</a></li>
+      </ul>
+    </nav>
+
+    <main>
+        <div class="hero-image">
+            <img src="ordinateur.jpeg" alt="Bannière ordinateur">
+        </div>
+
+<article class="content-container">
+    <h1 class="article-title">Le Logiciel : L'Intelligence Invisible</h1>
+    
+    <div class="article-text">
+        <p>Si l'ordinateur est le corps de la machine, le logiciel (software) en est l'esprit. C'est un ensemble d'instructions codées par des développeurs qui dictent à la machine ce qu'elle doit faire. Sans logiciel, un ordinateur ne serait qu'une boîte de métal et de plastique inutile.</p>
+        
+        <h2>Les deux grandes familles de logiciels</h2>
+        <p>On distingue généralement :</p>
+        <ul>
+            <li><strong>Le Logiciel Système :</strong> Comme Windows, macOS ou Android (systèmes d'exploitation). Ils gèrent le matériel et permettent aux autres programmes de fonctionner.</li>
+            <li><strong>Le Logiciel d'Application :</strong> Ce sont les outils que nous utilisons au quotidien (navigateurs web, traitements de texte, jeux ou notre future application de sécurité).</li>
+        </ul>
+
+        
+
+        <h2>Du code à l'action</h2>
+        <p>Pour créer un logiciel, on utilise des langages de programmation (comme le PHP, le JavaScript ou le Python que nous voyons à Simplon). Ce code est ensuite traduit en langage machine pour être exécuté par le processeur. C'est cette magie qui transforme des lignes de texte en une interface interactive.</p>
+
+        <h2>Logiciel et Prédiction de Sécurité</h2>
+        <p>Pour notre projet, le logiciel sera le moteur de calcul. C'est lui qui va recevoir les données saisies par l'utilisateur à Abidjan, les comparer à sa base de données, et afficher instantanément si la zone est à risque. Le logiciel rend la sécurité intelligente et accessible à tous via un simple écran.</p>
+    </div>
+</article>
+    </main>
+
+    <footer>
+        <p>Copyright 2026 - Simplon Côte d'Ivoire - Toute reproduction interdite</p>
+    </footer>
+</body>
+</html>
